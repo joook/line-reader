@@ -1,0 +1,22 @@
+# Local engines, model weights and working files
+/engines/*
+/models/*
+/input/*
+/output/*
+!/engines/.gitkeep
+!/models/.gitkeep
+!/input/.gitkeep
+!/output/.gitkeep
+
+# Keep the benchmark layout without generated audio
+/benchmark/audio/**
+!/benchmark/audio/**/
+!/benchmark/audio/**/.gitkeep
+
+# Local configuration and Python environments
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
